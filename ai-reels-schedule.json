@@ -348,6 +348,356 @@
    "time": "18:00",
    "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-60.mp4",
    "caption": "Discriminative vs Generative AI 🏷️\n\n🔹 Discriminative → sorts what exists: spam / not spam.\n🔹 Generative → creates something new: a brand-new email.\n\nClassify vs create: the two big families of AI.\n\nSave this for later 🔖\n\n#ai #generativeai #machinelearning #genai #deeplearning #techexplained #thenullnexus"
+  },
+  {
+   "reel": 61,
+   "date": "2026-12-08",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-61.mp4",
+   "caption": "Prompt Injection vs Jailbreak 🕵️\n\n🔹 Prompt injection → the attack hides inside data the AI reads (a web page, a PDF) and hijacks the agent.\n🔹 Jailbreak → the user types a trick directly to get around the model's rules.\n\nOne comes through the data, the other through the chat box.\n\nSave this for later 🔖\n\n#ai #aisecurity #promptinjection #llm #cybersecurity #techexplained #thenullnexus"
+  },
+  {
+   "reel": 62,
+   "date": "2026-12-08",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-62.mp4",
+   "caption": "Direct vs Indirect Prompt Injection 📨\n\n🔹 Direct → the attacker types the malicious instruction straight into the chat.\n🔹 Indirect → the attacker plants it in an email or PDF; the agent reads it later and obeys.\n\nIndirect injection is why agents must treat every document as untrusted.\n\nSave this for later 🔖\n\n#ai #aisecurity #promptinjection #aiagents #cybersecurity #techexplained #thenullnexus"
+  },
+  {
+   "reel": 63,
+   "date": "2026-12-08",
+   "time": "22:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-63.mp4",
+   "caption": "Full Tool Access vs Least Privilege 🔑\n\n🔹 Full access → the agent holds keys to email, files, payments and admin. One bad call reaches everything.\n🔹 Least privilege → it gets only the one read-only tool it needs. Bad calls hit a wall.\n\nGive agents the smallest set of keys that gets the job done.\n\nSave this for later 🔖\n\n#ai #aisecurity #aiagents #leastprivilege #cybersecurity #techexplained #thenullnexus"
+  },
+  {
+   "reel": 64,
+   "date": "2026-12-09",
+   "time": "08:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-64.mp4",
+   "caption": "No Sandbox vs Sandbox 📦\n\n🔹 No sandbox → AI-written code runs on your real server and can delete real files.\n🔹 Sandbox → the code runs in a sealed box. Damage stays inside, and the box resets.\n\nNever run model-written code without a cage.\n\nSave this for later 🔖\n\n#ai #aisecurity #sandbox #aiagents #devops #techexplained #thenullnexus"
+  },
+  {
+   "reel": 65,
+   "date": "2026-12-09",
+   "time": "10:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-65.mp4",
+   "caption": "Raw Logs vs PII Redaction 🔒\n\n🔹 Raw logs → names, phone numbers and emails get stored and sent to the model as-is.\n🔹 PII redaction → a filter masks them as [NAME], [PHONE], [EMAIL] first.\n\nProtect user data before it's stored, not after a leak.\n\nSave this for later 🔖\n\n#ai #privacy #pii #dataprotection #aisecurity #techexplained #thenullnexus"
+  },
+  {
+   "reel": 66,
+   "date": "2026-12-09",
+   "time": "12:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-66.mp4",
+   "caption": "Hallucination vs Grounded Answer 🧭\n\n🔹 Hallucination → the model invents a court case that sounds real but doesn't exist.\n🔹 Grounded → the model answers only from retrieved sources and shows the citation.\n\nSounding right isn't the same as being right.\n\nSave this for later 🔖\n\n#ai #hallucination #rag #llm #trustworthyai #techexplained #thenullnexus"
+  },
+  {
+   "reel": 67,
+   "date": "2026-12-09",
+   "time": "14:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-67.mp4",
+   "caption": "No Red Teaming vs Red Teaming 🎯\n\n🔹 No red teaming → you launch, and attackers find the weak spots first.\n🔹 Red teaming → your own team throws 100 attacks before launch and patches the holes.\n\nBreak it yourself before someone else does.\n\nSave this for later 🔖\n\n#ai #redteaming #aisecurity #aisafety #llm #techexplained #thenullnexus"
+  },
+  {
+   "reel": 68,
+   "date": "2026-12-09",
+   "time": "16:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-68.mp4",
+   "caption": "No Rate Limit vs Rate Limit 🚰\n\n🔹 No rate limit → one user fires 10,000 requests and your costs and servers spike.\n🔹 Rate limit → 60 per minute get through; the rest wait in a queue.\n\nAn open tap drains the tank.\n\nSave this for later 🔖\n\n#ai #ratelimiting #api #backend #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 69,
+   "date": "2026-12-09",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-69.mp4",
+   "caption": "MCP vs A2A 🔌\n\n🔹 MCP → connects an agent to tools and data: GitHub, Slack, databases.\n🔹 A2A → lets agents from different companies talk to each other.\n\nMCP: agent ↔ tools. A2A: agent ↔ agent.\n\nSave this for later 🔖\n\n#ai #mcp #a2a #aiagents #agenticai #techexplained #thenullnexus"
+  },
+  {
+   "reel": 70,
+   "date": "2026-12-09",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-70.mp4",
+   "caption": "Function Calling vs MCP 🧩\n\n🔹 Function calling → every app hand-writes a schema for every tool. 3 apps = 3 schemas per tool.\n🔹 MCP → the tool publishes itself once as an MCP server; any app discovers and plugs in.\n\nWrite it once, use it everywhere.\n\nSave this for later 🔖\n\n#ai #mcp #functioncalling #aiagents #llm #techexplained #thenullnexus"
+  },
+  {
+   "reel": 71,
+   "date": "2026-12-09",
+   "time": "22:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-71.mp4",
+   "caption": "API Agent vs Computer-Use Agent 🖱️\n\n🔹 API agent → one clean API call books the hotel in under a second.\n🔹 Computer-use agent → looks at the screen, moves the cursor, clicks and types like a person.\n\nAPIs are faster; computer use works where no API exists.\n\nSave this for later 🔖\n\n#ai #aiagents #computeruse #automation #agenticai #techexplained #thenullnexus"
+  },
+  {
+   "reel": 72,
+   "date": "2026-12-10",
+   "time": "08:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-72.mp4",
+   "caption": "Stateless vs Stateful Agent 💾\n\n🔹 Stateless → every crash or new request starts from step 1 again.\n🔹 Stateful → a state store remembers \"step 3 of 5, cart saved\" and picks up from there.\n\nLong tasks need memory of their own progress.\n\nSave this for later 🔖\n\n#ai #aiagents #agenticai #llm #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 73,
+   "date": "2026-12-10",
+   "time": "10:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-73.mp4",
+   "caption": "Single Model vs Model Router 🔀\n\n🔹 Single model → \"hi\" and \"debug this code\" both go to the biggest, priciest model.\n🔹 Router → easy requests go to a small model, hard ones to a big one.\n\nSame quality, a fraction of the cost.\n\nSave this for later 🔖\n\n#ai #modelrouting #llm #aiengineering #costoptimization #techexplained #thenullnexus"
+  },
+  {
+   "reel": 74,
+   "date": "2026-12-10",
+   "time": "12:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-74.mp4",
+   "caption": "No Retry vs Retry with Backoff 🔁\n\n🔹 No retry → one timeout and the whole task crashes.\n🔹 Retry with backoff → wait 1 s, retry, wait 2 s, retry… success.\n\nMost failures are temporary. Plan for them.\n\nSave this for later 🔖\n\n#ai #aiagents #reliability #backend #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 75,
+   "date": "2026-12-10",
+   "time": "14:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-75.mp4",
+   "caption": "All Tools in Context vs Tool Search 🧰\n\n🔹 All tools → 200 tool descriptions stuffed into every prompt. Slow, costly, confusing.\n🔹 Tool search → the agent searches a tool index and loads only the 3 it needs.\n\nCarry what you need, not everything you own.\n\nSave this for later 🔖\n\n#ai #aiagents #toolcalling #contextengineering #llm #techexplained #thenullnexus"
+  },
+  {
+   "reel": 76,
+   "date": "2026-12-10",
+   "time": "16:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-76.mp4",
+   "caption": "Chatbot vs Voice Agent 🎙️\n\n🔹 Chatbot → text in, LLM, text out.\n🔹 Voice agent → speech to text, LLM, text to speech. Every hop adds latency.\n\nVoice feels natural, but speed is everything.\n\nSave this for later 🔖\n\n#ai #voiceai #voiceagent #llm #conversationalai #techexplained #thenullnexus"
+  },
+  {
+   "reel": 77,
+   "date": "2026-12-10",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-77.mp4",
+   "caption": "Human Eval vs LLM-as-Judge ⚖️\n\n🔹 Human eval → people score about 20 answers an hour. Slow, but the gold standard.\n🔹 LLM-as-judge → a judge model scores thousands an hour against a rubric.\n\nUse humans to calibrate, the judge to scale.\n\nSave this for later 🔖\n\n#ai #llmevals #llmasjudge #aiengineering #mlops #techexplained #thenullnexus"
+  },
+  {
+   "reel": 78,
+   "date": "2026-12-10",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-78.mp4",
+   "caption": "Vibe Check vs Eval Suite 📊\n\n🔹 Vibe check → try 3 prompts and say \"looks good\".\n🔹 Eval suite → 200 test cases on every change. Score goes 92% → 95%.\n\nFeelings don't scale. Tests do.\n\nSave this for later 🔖\n\n#ai #llmevals #aiengineering #testing #mlops #techexplained #thenullnexus"
+  },
+  {
+   "reel": 79,
+   "date": "2026-12-10",
+   "time": "22:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-79.mp4",
+   "caption": "Offline Eval vs Online Monitoring 📈\n\n🔹 Offline eval → run a test set before launch. 22/24 passed.\n🔹 Online monitoring → watch live traffic and get alerted when errors spike.\n\nYou need both: before launch and after.\n\nSave this for later 🔖\n\n#ai #monitoring #llmevals #mlops #observability #techexplained #thenullnexus"
+  },
+  {
+   "reel": 80,
+   "date": "2026-12-11",
+   "time": "08:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-80.mp4",
+   "caption": "Exact Match vs Semantic Match 🎯\n\n🔹 Exact match → \"Paris\" vs \"It's Paris.\" → marked wrong.\n🔹 Semantic match → compares meaning → marked right.\n\nScore answers by meaning, not letters.\n\nSave this for later 🔖\n\n#ai #llmevals #nlp #aiengineering #embeddings #techexplained #thenullnexus"
+  },
+  {
+   "reel": 81,
+   "date": "2026-12-11",
+   "time": "10:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-81.mp4",
+   "caption": "No Tracing vs Tracing 🔍\n\n🔹 No tracing → the agent fails and you get one red \"error\" box.\n🔹 Tracing → a timeline of every step shows the exact tool call that timed out.\n\nYou can't fix what you can't see.\n\nSave this for later 🔖\n\n#ai #observability #tracing #aiagents #mlops #techexplained #thenullnexus"
+  },
+  {
+   "reel": 82,
+   "date": "2026-12-11",
+   "time": "12:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-82.mp4",
+   "caption": "Benchmark Score vs Real-World Task 🧪\n\n🔹 Benchmark → the model scores 90% on clean test questions.\n🔹 Your real task → the same model scores 60% on your messy PDFs and edge cases.\n\nTest on your data before you trust the leaderboard.\n\nSave this for later 🔖\n\n#ai #benchmarks #llmevals #llm #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 83,
+   "date": "2026-12-11",
+   "time": "14:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-83.mp4",
+   "caption": "Gut Feeling vs A/B Test 🧪\n\n🔹 Gut feeling → \"Prompt B sounds better\" → shipped.\n🔹 A/B test → split real traffic 50/50. Prompt A wins on real clicks.\n\nOpinions are cheap. Evidence decides.\n\nSave this for later 🔖\n\n#ai #abtesting #promptengineering #productmanagement #datadriven #techexplained #thenullnexus"
+  },
+  {
+   "reel": 84,
+   "date": "2026-12-11",
+   "time": "16:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-84.mp4",
+   "caption": "SQL Database vs Vector Database 🗃️\n\n🔹 SQL → `WHERE price < 500` returns exact matches.\n🔹 Vector DB → \"cozy winter jacket\" returns the nearest meaning: hoodies, wool coats, puffers.\n\nExact filters vs similar meaning. Most AI apps use both.\n\nSave this for later 🔖\n\n#ai #vectordatabase #sql #rag #database #techexplained #thenullnexus"
+  },
+  {
+   "reel": 85,
+   "date": "2026-12-11",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-85.mp4",
+   "caption": "Batch vs Streaming Pipeline 🌊\n\n🔹 Batch → data piles up all day and one big job runs at midnight.\n🔹 Streaming → every event is processed the moment it arrives.\n\nResults tomorrow vs results in seconds.\n\nSave this for later 🔖\n\n#ai #dataengineering #streaming #bigdata #datapipeline #techexplained #thenullnexus"
+  },
+  {
+   "reel": 86,
+   "date": "2026-12-11",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-86.mp4",
+   "caption": "ETL vs ELT 🔄\n\n🔹 ETL → extract, transform on a separate server, then load into the warehouse.\n🔹 ELT → extract, load raw, then transform inside the warehouse with SQL.\n\nModern cloud warehouses made ELT the default.\n\nSave this for later 🔖\n\n#ai #dataengineering #etl #elt #datawarehouse #techexplained #thenullnexus"
+  },
+  {
+   "reel": 87,
+   "date": "2026-12-11",
+   "time": "22:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-87.mp4",
+   "caption": "Data Lake vs Data Warehouse 🏞️\n\n🔹 Data lake → everything raw, any format: images, logs, CSVs, videos.\n🔹 Data warehouse → clean, structured tables, ready for queries.\n\nStore everything vs store it organised.\n\nSave this for later 🔖\n\n#ai #dataengineering #datalake #datawarehouse #bigdata #techexplained #thenullnexus"
+  },
+  {
+   "reel": 88,
+   "date": "2026-12-12",
+   "time": "08:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-88.mp4",
+   "caption": "Re-Embed Everything vs Incremental Indexing 🧮\n\n🔹 Re-embed everything → 1 doc changes, so all 1,000,000 get re-embedded.\n🔹 Incremental → only the 1 changed doc is re-embedded and swapped in.\n\nUpdate what changed, not the whole library.\n\nSave this for later 🔖\n\n#ai #rag #embeddings #vectordatabase #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 89,
+   "date": "2026-12-12",
+   "time": "10:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-89.mp4",
+   "caption": "Monolith vs Microservices 🧱\n\n🔹 Monolith → chat, search and billing in one app. One bug takes everything down.\n🔹 Microservices → separate services. Billing fails, chat and search keep running.\n\nIsolate failures so one bug isn't an outage.\n\nSave this for later 🔖\n\n#ai #microservices #systemdesign #backend #softwarearchitecture #techexplained #thenullnexus"
+  },
+  {
+   "reel": 90,
+   "date": "2026-12-12",
+   "time": "12:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-90.mp4",
+   "caption": "Serverless GPU vs Dedicated GPU ⚡\n\n🔹 Serverless → the GPU spins up per request: cold starts, but pay per call.\n🔹 Dedicated → always on, instant answers, but you pay every hour, even idle.\n\nSpiky traffic → serverless. Steady traffic → dedicated.\n\nSave this for later 🔖\n\n#ai #gpu #serverless #mlops #cloudcomputing #techexplained #thenullnexus"
+  },
+  {
+   "reel": 91,
+   "date": "2026-12-12",
+   "time": "14:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-91.mp4",
+   "caption": "Single Region vs Multi-Region 🌍\n\n🔹 Single region → everyone hits one US data centre. Far users wait ~420 ms.\n🔹 Multi-region → users route to the nearest region. ~40 ms for everyone.\n\nDistance is latency.\n\nSave this for later 🔖\n\n#ai #cloudcomputing #latency #systemdesign #devops #techexplained #thenullnexus"
+  },
+  {
+   "reel": 92,
+   "date": "2026-12-12",
+   "time": "16:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-92.mp4",
+   "caption": "Polling vs Webhooks 🔔\n\n🔹 Polling → your app asks \"done yet?\" again and again, mostly getting \"no\".\n🔹 Webhooks → the server calls you once, when the job is done.\n\nStop asking. Get told.\n\nSave this for later 🔖\n\n#ai #webhooks #api #backend #systemdesign #techexplained #thenullnexus"
+  },
+  {
+   "reel": 93,
+   "date": "2026-12-12",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-93.mp4",
+   "caption": "CPU vs GPU 🖥️\n\n🔹 CPU → a few strong cores work through 1,000 maths jobs a few at a time.\n🔹 GPU → thousands of simple cores take all 1,000 at once.\n\nThat's why AI runs on GPUs.\n\nSave this for later 🔖\n\n#ai #gpu #cpu #deeplearning #hardware #techexplained #thenullnexus"
+  },
+  {
+   "reel": 94,
+   "date": "2026-12-12",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-94.mp4",
+   "caption": "GPU vs TPU 🔲\n\n🔹 GPU → general-purpose: games, video and AI.\n🔹 TPU → built only for matrix maths, so more AI speed per watt.\n\nFlexible vs specialised.\n\nSave this for later 🔖\n\n#ai #tpu #gpu #hardware #deeplearning #techexplained #thenullnexus"
+  },
+  {
+   "reel": 95,
+   "date": "2026-12-12",
+   "time": "22:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-95.mp4",
+   "caption": "Training Hardware vs Inference Hardware 🏭\n\n🔹 Training → thousands of linked GPUs running for weeks.\n🔹 Inference → one small chip answering requests in milliseconds.\n\nBuilding the brain vs running it.\n\nSave this for later 🔖\n\n#ai #hardware #gpu #inference #deeplearning #techexplained #thenullnexus"
+  },
+  {
+   "reel": 96,
+   "date": "2026-12-13",
+   "time": "08:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-96.mp4",
+   "caption": "VRAM vs System RAM 🛣️\n\n🔹 VRAM → weights sit right next to the GPU cores: ~1,000 GB/s.\n🔹 System RAM → weights cross a slow PCIe bridge: ~30 GB/s. Cores sit waiting.\n\nFit the model in VRAM or pay in speed.\n\nSave this for later 🔖\n\n#ai #gpu #vram #localai #hardware #techexplained #thenullnexus"
+  },
+  {
+   "reel": 97,
+   "date": "2026-12-13",
+   "time": "10:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-97.mp4",
+   "caption": "Compute-Bound vs Memory-Bound ⚖️\n\n🔹 Compute-bound → cores maxed out, memory lane half empty (prefill, training).\n🔹 Memory-bound → cores idle, waiting on data (decoding tokens one by one).\n\nKnow your bottleneck before you optimise.\n\nSave this for later 🔖\n\n#ai #inference #gpu #performance #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 98,
+   "date": "2026-12-13",
+   "time": "12:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-98.mp4",
+   "caption": "Cloud GPU vs Edge Device 📷\n\n🔹 Cloud → every camera frame travels to the cloud and back: ~300 ms, needs internet.\n🔹 Edge → a chip inside the camera decides on the spot: ~10 ms, works offline.\n\nThink far away or think right here.\n\nSave this for later 🔖\n\n#ai #edgeai #iot #computervision #hardware #techexplained #thenullnexus"
+  },
+  {
+   "reel": 99,
+   "date": "2026-12-13",
+   "time": "14:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-99.mp4",
+   "caption": "Data Parallelism vs Model Parallelism 🧩\n\n🔹 Data parallelism → the same model copied to 4 GPUs, each with a slice of the data.\n🔹 Model parallelism → one model split across 4 GPUs, each holding different layers.\n\nCopy the model or split the model.\n\nSave this for later 🔖\n\n#ai #distributedtraining #gpu #deeplearning #llm #techexplained #thenullnexus"
+  },
+  {
+   "reel": 100,
+   "date": "2026-12-13",
+   "time": "16:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-100.mp4",
+   "caption": "FP32 vs BF16 🔢\n\n🔹 FP32 → 32 bits per number: every decimal, more memory.\n🔹 BF16 → 16 bits per number: half the memory, about 2× faster, nearly as accurate.\n\nMost modern models train in BF16.\n\nSave this for later 🔖\n\n#ai #deeplearning #bf16 #gpu #llm #techexplained #thenullnexus"
+  },
+  {
+   "reel": 101,
+   "date": "2026-12-13",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-101.mp4",
+   "caption": "Wrapper vs AI-Native Product 🏰\n\n🔹 Wrapper → user input, one API call, output. Easy to copy.\n🔹 AI-native → your data, workflows, memory and evals wrapped around the model.\n\nThe model isn't your moat. Everything around it is.\n\nSave this for later 🔖\n\n#ai #aiproduct #startups #genai #buildinpublic #techexplained #thenullnexus"
+  },
+  {
+   "reel": 102,
+   "date": "2026-12-13",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-102.mp4",
+   "caption": "Demo vs Production 🚀\n\n🔹 Demo → one happy path works once, on stage.\n🔹 Production → edge cases, timeouts, retries, rate limits, monitoring, costs, evals, fallbacks.\n\nThe demo is 10% of the work.\n\nSave this for later 🔖\n\n#ai #aiengineering #production #llm #startups #techexplained #thenullnexus"
+  },
+  {
+   "reel": 103,
+   "date": "2026-12-13",
+   "time": "22:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-103.mp4",
+   "caption": "Separate Chat UI vs Embedded AI 🧲\n\n🔹 Chat UI → leave your work, copy, switch tabs, paste, switch back.\n🔹 Embedded AI → suggestions appear right inside the form you're filling.\n\nThe best AI comes to where the work is.\n\nSave this for later 🔖\n\n#ai #ux #aiproduct #productdesign #genai #techexplained #thenullnexus"
+  },
+  {
+   "reel": 104,
+   "date": "2026-12-14",
+   "time": "08:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-104.mp4",
+   "caption": "Pay Per Token vs Self-Hosting 💰\n\n🔹 Pay per token → cheap to start, but cost grows with every user.\n🔹 Self-hosting → a flat server cost that wins after the break-even point.\n\nStart on APIs, do the maths as you scale.\n\nSave this for later 🔖\n\n#ai #llm #costoptimization #startups #mlops #techexplained #thenullnexus"
+  },
+  {
+   "reel": 105,
+   "date": "2026-12-14",
+   "time": "10:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-105.mp4",
+   "caption": "Sync Response vs Job Queue ⏱️\n\n🔹 Sync → the page waits for a 2-minute report and times out.\n🔹 Job queue → instant job ID; you get notified when the report is ready.\n\nLong AI tasks belong in a queue.\n\nSave this for later 🔖\n\n#ai #backend #systemdesign #queue #aiengineering #techexplained #thenullnexus"
+  },
+  {
+   "reel": 106,
+   "date": "2026-12-14",
+   "time": "12:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-106.mp4",
+   "caption": "No Fallback vs Model Fallback 🛟\n\n🔹 No fallback → provider A goes down, so your app goes down.\n🔹 Fallback → a router auto-switches to provider B. Users never notice.\n\nNever depend on a single model provider.\n\nSave this for later 🔖\n\n#ai #reliability #llm #aiengineering #systemdesign #techexplained #thenullnexus"
+  },
+  {
+   "reel": 107,
+   "date": "2026-12-14",
+   "time": "14:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-107.mp4",
+   "caption": "Long Prompt vs Fine-Tuned Small Model 🎯\n\n🔹 Long prompt → a 3,000-word instruction sent to a big model on every call.\n🔹 Fine-tuned small model → already knows the job; a short prompt is enough.\n\nTeach it once instead of explaining it every time.\n\nSave this for later 🔖\n\n#ai #finetuning #slm #llm #costoptimization #techexplained #thenullnexus"
+  },
+  {
+   "reel": 108,
+   "date": "2026-12-14",
+   "time": "16:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-108.mp4",
+   "caption": "Labelled Once vs User Feedback Loop ♻️\n\n🔹 Labelled once → the team labels data once and the model slowly goes stale.\n🔹 Feedback loop → user thumbs up/down flow into evals and training every week.\n\nYour users are your best data source.\n\nSave this for later 🔖\n\n#ai #mlops #feedbackloop #aiproduct #machinelearning #techexplained #thenullnexus"
+  },
+  {
+   "reel": 109,
+   "date": "2026-12-14",
+   "time": "18:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-109.mp4",
+   "caption": "Copilot vs Autopilot ✈️\n\n🔹 Copilot → AI suggests each step; you approve.\n🔹 Autopilot → AI completes the whole task and reports back.\n\nStart as a copilot, earn the right to autopilot.\n\nSave this for later 🔖\n\n#ai #aiagents #copilot #automation #agenticai #techexplained #thenullnexus"
+  },
+  {
+   "reel": 110,
+   "date": "2026-12-14",
+   "time": "20:00",
+   "video_url": "https://raw.githubusercontent.com/thenullnexus/assets/main/null-nexus-ai-reel-110.mp4",
+   "caption": "Build vs Buy (AI) 🏗️\n\n🔹 Build → your own model: data, GPUs, an ML team, months of work. Full control.\n🔹 Buy → call an API and ship in a week. Less control.\n\nMost teams should buy first and build only what makes them different.\n\nSave this for later 🔖\n\n#ai #startups #aistrategy #llm #productmanagement #techexplained #thenullnexus"
   }
  ]
 }
